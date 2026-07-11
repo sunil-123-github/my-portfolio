@@ -20,23 +20,7 @@ export default function Home() {
 
             {/* Navigation */}
             <ul className="hidden md:flex items-center gap-10 text-gray-700 dark:text-gray-300 font-medium">
-              {/* <li>
-                <a
-                  href="#home"
-                  className="hover:text-indigo-600 transition duration-300"
-                >
-                  Home
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="#about"
-                  className="hover:text-indigo-600 transition duration-300"
-                >
-                  About
-                </a>
-              </li> */}
+             
 
               <li>
                 <a

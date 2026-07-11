@@ -13,8 +13,59 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sunil Kumbhar",
-  description: "Architect Of High Performing Apps",
+  title: "Sunil Kumbhar | Software Engineer | Full Stack Developer",
+  description:
+    "Sunil Kumbhar is a Software Engineer specializing in building scalable, high-performance web applications using React, Next.js, Node.js, and modern technologies. Explore my projects, skills, and experience.",
+  keywords: [
+    "Sunil Kumbhar",
+    "Software Engineer",
+    "Full Stack Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "React Developer",
+    "Next.js Developer",
+    "Node.js Developer",
+    "JavaScript Developer",
+    "TypeScript Developer",
+    "Web Developer",
+    "Software Development",
+    "Scalable Web Applications",
+    "Portfolio",
+  ],
+  authors: [
+    {
+      name: "Sunil Kumbhar",
+    },
+  ],
+  creator: "Sunil Kumbhar",
+  openGraph: {
+    title: "Sunil Kumbhar | Software Engineer",
+    description:
+      "Software Engineer building scalable and high-performance web applications with modern technologies.",
+    url: "https://your-domain.com",
+    siteName: "Sunil Kumbhar Portfolio",
+    images: [
+      {
+        url: "/myphoto.jpg",
+        width: 800,
+        height: 800,
+        alt: "Sunil Kumbhar - Software Engineer",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sunil Kumbhar | Software Engineer",
+    description:
+      "Building scalable web applications with React, Next.js, Node.js, and modern engineering practices.",
+    images: ["/myphoto.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
